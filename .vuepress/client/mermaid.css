@@ -1,0 +1,11 @@
+img.mermaid {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  height: auto;
+  color-scheme: light;
+}
+
+html.dark img.mermaid {
+  color-scheme: dark;
+}

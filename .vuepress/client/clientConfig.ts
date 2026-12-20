@@ -1,4 +1,6 @@
 import { defineClientConfig } from 'vuepress/client'
+import './mermaid.css'
+import './medium-zoom.css'
 
 export default defineClientConfig({
   setup() {

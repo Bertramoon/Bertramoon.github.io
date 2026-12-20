@@ -1,0 +1,4 @@
+/* 关闭时主题会先移除 .medium-zoom--opened，淡出期间仍需覆盖插件的白色背景。 */
+body > .medium-zoom-overlay {
+  background-color: inherit !important;
+}

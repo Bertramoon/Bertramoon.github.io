@@ -3,6 +3,7 @@ import recoTheme from "vuepress-theme-reco";
 import { viteBundler } from '@vuepress/bundler-vite'
 import { webpackBundler } from '@vuepress/bundler-webpack'
 import { fixImgAssetPlugin } from './plugin-fix-img-asset'
+import { mermaidPlugin } from './plugin-mermaid'
 import { mediumZoomPlugin } from '@vuepress/plugin-medium-zoom'
 import { getDirname, path } from 'vuepress/utils'
 
@@ -15,6 +16,7 @@ export default defineUserConfig({
   bundler: viteBundler(),
   plugins: [
     fixImgAssetPlugin,
+    mermaidPlugin,
     mediumZoomPlugin({
       selector: '.theme-reco-md-content > img, .theme-reco-md-content :not(a) > img',
       zoomOptions: {
